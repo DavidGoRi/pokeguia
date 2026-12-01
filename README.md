@@ -18,5 +18,8 @@ Hecho por **David Gómez Rivas**, técnico de soporte IT y sistemas. **Disponibl
 
 Si te resulta útil, puedes [invitarme a un café en Ko-fi](https://ko-fi.com/davidgmri). Es totalmente opcional: la web seguirá siendo gratis.
 
+<!-- requests-section -->
+**¿Quieres que arregle o mejore algo?** Escríbeme a [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com?subject=%5Bpokeguia%5D%20) indicando **de qué repositorio** quieres hablar (este es **pokeguia**) y **qué fallo, cambio o mejora** quieres que haga.
+
 Más proyectos en [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
